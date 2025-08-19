@@ -1,0 +1,31 @@
+.sidebar {
+  width: 16rem; /* 64 in Tailwind = 16rem */
+  background-color: #1e3a8a; /* Tailwind's bg-blue-800 */
+  color: white;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.sidebar h2 {
+  font-size: 1.5rem; /* Tailwind's text-2xl */
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem; /* Tailwind's space-y-2 */
+}
+
+.sidebar a {
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  text-decoration: none;
+  color: inherit;
+  transition: background-color 0.3s ease;
+}
+
+.sidebar a:hover {
+  background-color: #2563eb; /* Tailwind's hover:bg-blue-600 */
+}
